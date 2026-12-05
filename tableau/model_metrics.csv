@@ -1,0 +1,13 @@
+model,dataset,metric,value
+Scorecard,valid,AUC,0.7398
+Scorecard,test,AUC,0.747
+LightGBM,valid,AUC,0.7748
+LightGBM,test,AUC,0.7765
+Scorecard,valid,Gini,0.4796
+Scorecard,test,Gini,0.494
+LightGBM,valid,Gini,0.5497
+LightGBM,test,Gini,0.553
+Scorecard,valid,KS,0.362
+Scorecard,test,KS,0.3652
+LightGBM,valid,KS,0.4096
+LightGBM,test,KS,0.4153

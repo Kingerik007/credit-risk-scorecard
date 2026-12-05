@@ -1,0 +1,21 @@
+SK_ID_CURR,score,pd_lgbm,reason_1,reason_2,reason_3,reason_4
+331392,513,0.2764221057624712,Low credit scores from external credit bureaus,Long repayment term relative to instalment size,No strong external credit score,At least one external credit score is very low
+431819,509,0.3259609460190628,Low credit scores from external credit bureaus,No strong external credit score,Loan amount is high relative to the value of goods purchased,Instalment amount
+260188,518,0.1298530443830357,Low credit scores from external credit bureaus,No strong external credit score,High total credit amounts with other lenders,Past overdue amounts with other lenders
+424965,508,0.1522723349420467,Low credit scores from external credit bureaus,At least one external credit score is very low,Occupation category,Low external credit score (source 3)
+159133,513,0.370488955575029,Low credit scores from external credit bureaus,At least one external credit score is very low,Long repayment term relative to instalment size,Loan amount is high relative to the value of goods purchased
+105685,520,0.1078593021169261,Low credit scores from external credit bureaus,Loan amount is high relative to the value of goods purchased,Loan amount is high relative to the value of goods purchased,Occupation category
+193773,515,0.3267293295076635,Low credit scores from external credit bureaus,At least one external credit score is very low,Low external credit score (source 3),Past overdue amounts with other lenders
+149460,514,0.302297583618168,Low credit scores from external credit bureaus,At least one external credit score is very low,Low external credit score (source 3),FLAG_WORK_PHONE
+102603,498,0.2306944734916952,Low credit scores from external credit bureaus,High utilisation of existing credit lines,Long repayment term relative to instalment size,No strong external credit score
+142723,519,0.2672040266180831,Low credit scores from external credit bureaus,At least one external credit score is very low,High utilisation of existing credit lines,Employer sector
+332731,501,0.3245655281467558,Low credit scores from external credit bureaus,High utilisation of existing credit lines,bur_n_microloans,Low external credit score (source 3)
+121480,517,0.3093292721154979,Low credit scores from external credit bureaus,High utilisation of existing credit lines,Low external credit score (source 3),Occupation category
+302390,505,0.181933990942829,Low credit scores from external credit bureaus,High utilisation of existing credit lines,Low external credit score (source 3),No strong external credit score
+162950,510,0.2170301181570617,Low credit scores from external credit bureaus,At least one external credit score is very low,Low external credit score (source 3),Household status
+357738,503,0.6197208072956044,Low credit scores from external credit bureaus,At least one external credit score is very low,Long repayment term relative to instalment size,Employer sector
+412344,517,0.4450254557688625,Low credit scores from external credit bureaus,Recently opened credit with another lender,No strong external credit score,Long repayment term relative to instalment size
+179409,515,0.373133472105197,Low credit scores from external credit bureaus,Employer sector,Low external credit score (source 1),No strong external credit score
+158249,517,0.1101025808170944,Low credit scores from external credit bureaus,Low external credit score (source 3),Number of active loans with other lenders,bur_n_credit_cards
+433004,498,0.5814480213395354,Low credit scores from external credit bureaus,High utilisation of existing credit lines,At least one external credit score is very low,Long repayment term relative to instalment size
+184752,508,0.3336058376738965,Low credit scores from external credit bureaus,At least one external credit score is very low,Low external credit score (source 3),Number of active loans with other lenders

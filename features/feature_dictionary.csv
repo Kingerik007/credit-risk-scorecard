@@ -1,0 +1,98 @@
+feature,source,dtype,missing_pct,gini_train,description
+NAME_CONTRACT_TYPE,application (raw),str,0.0,,
+FLAG_OWN_CAR,application (raw),str,0.0,,
+FLAG_OWN_REALTY,application (raw),str,0.0,,
+CNT_CHILDREN,application (raw),int64,0.0,0.034,
+AMT_INCOME_TOTAL,application (raw),float64,0.0,0.039,
+AMT_CREDIT,application (raw),float64,0.0,0.037,
+AMT_ANNUITY,application (raw),float64,0.0,0.001,
+AMT_GOODS_PRICE,application (raw),float64,0.1,0.066,
+NAME_TYPE_SUITE,application (raw),str,0.4,,
+NAME_INCOME_TYPE,application (raw),str,0.0,,
+NAME_EDUCATION_TYPE,application (raw),str,0.0,,
+NAME_FAMILY_STATUS,application (raw),str,0.0,,
+NAME_HOUSING_TYPE,application (raw),str,0.0,,
+REGION_POPULATION_RELATIVE,application (raw),float64,0.0,0.063,
+OWN_CAR_AGE,application (raw),float64,66.0,0.119,
+FLAG_EMP_PHONE,application (raw),int64,0.0,0.065,
+FLAG_WORK_PHONE,application (raw),int64,0.0,0.041,
+FLAG_PHONE,application (raw),int64,0.0,0.039,
+FLAG_EMAIL,application (raw),int64,0.0,0.0,
+OCCUPATION_TYPE,application (raw),str,31.4,,
+CNT_FAM_MEMBERS,application (raw),float64,0.0,0.012,
+REGION_RATING_CLIENT,application (raw),int64,0.0,0.098,
+REGION_RATING_CLIENT_W_CITY,application (raw),int64,0.0,0.1,
+WEEKDAY_APPR_PROCESS_START,application (raw),str,0.0,,
+HOUR_APPR_PROCESS_START,application (raw),int64,0.0,0.051,
+REG_REGION_NOT_LIVE_REGION,application (raw),int64,0.0,0.003,
+REG_REGION_NOT_WORK_REGION,application (raw),int64,0.0,0.006,
+LIVE_REGION_NOT_WORK_REGION,application (raw),int64,0.0,0.002,
+REG_CITY_NOT_LIVE_CITY,application (raw),int64,0.0,0.045,
+REG_CITY_NOT_WORK_CITY,application (raw),int64,0.0,0.079,
+LIVE_CITY_NOT_WORK_CITY,application (raw),int64,0.0,0.046,
+ORGANIZATION_TYPE,application (raw),str,0.0,,
+EXT_SOURCE_1,application (raw),float64,56.4,0.328,
+EXT_SOURCE_2,application (raw),float64,0.2,0.311,
+EXT_SOURCE_3,application (raw),float64,19.8,0.355,
+TOTALAREA_MODE,application (raw),float64,48.2,0.084,
+OBS_30_CNT_SOCIAL_CIRCLE,application (raw),float64,0.3,0.019,
+DEF_30_CNT_SOCIAL_CIRCLE,application (raw),float64,0.3,0.037,
+OBS_60_CNT_SOCIAL_CIRCLE,application (raw),float64,0.3,0.019,
+DEF_60_CNT_SOCIAL_CIRCLE,application (raw),float64,0.3,0.03,
+DAYS_LAST_PHONE_CHANGE,application (raw),float64,12.1,0.112,
+AMT_REQ_CREDIT_BUREAU_HOUR,application (raw),float64,13.5,0.001,
+AMT_REQ_CREDIT_BUREAU_DAY,application (raw),float64,13.5,0.002,
+AMT_REQ_CREDIT_BUREAU_WEEK,application (raw),float64,13.5,0.0,
+AMT_REQ_CREDIT_BUREAU_MON,application (raw),float64,13.5,0.008,
+AMT_REQ_CREDIT_BUREAU_QRT,application (raw),float64,13.5,0.014,
+AMT_REQ_CREDIT_BUREAU_YEAR,application (raw),float64,13.5,0.037,
+FLAG_EMPLOYED_ANOM,engineered,int64,0.0,0.065,1 = DAYS_EMPLOYED placeholder (pensioner/unemployed)
+AGE_YEARS,engineered,float64,0.0,0.165,Applicant age in years
+YEARS_EMPLOYED,engineered,float64,18.0,0.167,Years in current job (NaN for pensioners/unemployed)
+YEARS_REGISTRATION,engineered,float64,0.0,0.085,Years since registration changed
+YEARS_ID_PUBLISH,engineered,float64,0.0,0.109,Years since ID document issued
+EMPLOYED_TO_AGE,engineered,float64,18.0,0.142,Share of life spent in current job
+CREDIT_TO_INCOME,engineered,float64,0.0,0.003,Loan amount / annual income
+ANNUITY_TO_INCOME,engineered,float64,0.0,0.038,Yearly instalment / annual income (payment-to-income)
+LOAN_TO_VALUE,engineered,float64,0.1,0.135,Loan amount / price of goods financed
+CREDIT_TERM_YEARS,engineered,float64,0.0,0.062,Loan amount / yearly instalment ≈ term in years
+INCOME_PER_PERSON,engineered,float64,0.0,0.036,Income / family members
+DOWN_PAYMENT_SHARE,engineered,float64,0.1,0.135,(Goods price − loan) / goods price
+EXT_MEAN,engineered,float64,0.1,0.431,Mean of 3 external credit scores
+EXT_MIN,engineered,float64,0.1,0.379,Min of external scores
+EXT_MAX,engineered,float64,0.1,0.372,Max of external scores
+EXT_STD,engineered,float64,11.9,0.096,Disagreement between external scores
+EXT_N_MISSING,engineered,int64,0.0,0.053,Number of missing external scores
+N_DOCUMENTS,engineered,int64,0.0,0.021,Documents provided
+N_CONTACT_FLAGS,engineered,int64,0.0,0.042,Contact channels provided
+N_ENQUIRIES_TOTAL,engineered,float64,13.5,0.023,Credit bureau enquiries (all windows)
+N_ADDRESS_MISMATCH,engineered,int64,0.0,0.078,Region/city mismatch flags
+bur_n_loans,bureau SQL,float64,0.0,0.046,
+bur_n_active,bureau SQL,float64,0.0,0.058,
+bur_n_closed,bureau SQL,float64,0.0,0.108,
+bur_n_bad_or_sold,bureau SQL,float64,0.0,0.004,
+bur_n_credit_types,bureau SQL,float64,0.0,0.032,
+bur_n_credit_cards,bureau SQL,float64,0.0,0.022,
+bur_n_microloans,bureau SQL,float64,0.0,0.018,
+bur_n_secured,bureau SQL,float64,0.0,0.035,
+bur_months_since_last_credit,bureau SQL,float64,14.3,0.164,
+bur_months_since_first_credit,bureau SQL,float64,14.3,0.151,
+bur_n_loans_last_12m,bureau SQL,float64,0.0,0.104,
+bur_active_credit_sum,bureau SQL,float64,29.3,0.01,
+bur_active_debt_sum,bureau SQL,float64,29.3,0.072,
+bur_active_annuity_sum,bureau SQL,float64,29.3,0.031,
+bur_active_utilisation,bureau SQL,float64,30.3,0.155,
+bur_overdue_amt,bureau SQL,float64,14.3,0.015,
+bur_max_days_overdue_now,bureau SQL,float64,14.3,0.015,
+bur_max_overdue_amt_ever,bureau SQL,float64,14.3,0.069,
+bur_n_prolongations,bureau SQL,float64,0.0,0.003,
+bur_worst_status_ever,bureau SQL,Int32,70.1,0.077,
+bur_worst_status_12m,bureau SQL,Int32,70.8,0.082,
+bur_n_dpd_months_12m,bureau SQL,float64,0.0,0.023,
+bur_avg_share_months_dpd,bureau SQL,float64,70.1,0.095,
+bur_avg_share_months_dpd30,bureau SQL,float64,70.1,0.016,
+bur_n_loans_with_history,bureau SQL,float64,0.0,0.004,
+FLAG_NO_BUREAU,engineered,int64,0.0,0.043,1 = no credit-bureau record
+TOTAL_ANNUITY_TO_INCOME,engineered,float64,0.0,0.045,(This loan + other active loans) yearly instalments / income
+BUR_DEBT_TO_INCOME,engineered,float64,29.3,0.084,Outstanding debt at other lenders / income
+N_HOUSING_MISSING,engineered,int64,0.0,0.075,Count of missing housing fields

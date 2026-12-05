@@ -1,0 +1,53 @@
+{
+  "scorecard_features": [
+    "EXT_MEAN",
+    "DOWN_PAYMENT_SHARE",
+    "OCCUPATION_TYPE",
+    "EXT_SOURCE_3",
+    "NAME_EDUCATION_TYPE",
+    "YEARS_EMPLOYED",
+    "bur_active_utilisation",
+    "bur_max_overdue_amt_ever",
+    "OWN_CAR_AGE",
+    "TOTALAREA_MODE",
+    "bur_n_active",
+    "bur_months_since_first_credit",
+    "DAYS_LAST_PHONE_CHANGE"
+  ],
+  "scaling": {
+    "base": 600,
+    "base_odds": 50,
+    "pdo": 20
+  },
+  "lgbm_best_iteration": 804,
+  "metrics": {
+    "Scorecard \u2014 valid": {
+      "AUC": 0.7398,
+      "Gini": 0.4796,
+      "KS": 0.362
+    },
+    "Scorecard \u2014 test": {
+      "AUC": 0.747,
+      "Gini": 0.494,
+      "KS": 0.3652
+    },
+    "LightGBM \u2014 valid": {
+      "AUC": 0.7748,
+      "Gini": 0.5497,
+      "KS": 0.4096
+    },
+    "LightGBM \u2014 test": {
+      "AUC": 0.7765,
+      "Gini": 0.553,
+      "KS": 0.4153
+    }
+  },
+  "decision": {
+    "lgd": 0.45,
+    "margin": 0.15,
+    "optimal_approval_rate": 0.9500000000000004,
+    "pd_cutoff_lgbm": 0.26377792263458966,
+    "score_decline_below": 521.0,
+    "score_approve_from": 537.0
+  }
+}
