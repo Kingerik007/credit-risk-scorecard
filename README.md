@@ -120,5 +120,5 @@ python src/export_tableau.py
 
 ---
 ## Author
-**Rajat Rohilla** · MS Applied Data Science, Syracuse University  
+**Rajat Rohilla** ·
 [LinkedIn](https://www.linkedin.com/in/rohillarajat) · [Tableau Public](https://public.tableau.com/app/profile/rajatroh001)
